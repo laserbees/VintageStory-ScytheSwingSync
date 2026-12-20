@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "laserbeesscythe",
+  "name": "Scythe Swing Sync",
+  "authors": ["laserbees"],
+  "description": "Syncs the scythe swing animation with the grass cut. Letting go after a cut ends the swing right away instead of playing a second, useless swing, and holding the button mows in step with the animation. Swing speed follows the tool mining speed world setting, and the extra blocks a cut takes are always the same kind of plant as the one you aim at (ripe crops only take ripe crops of the same type).",
+  "version": "1.2.2",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": false,
+  "dependencies": { "game": "1.22.0", "survival": "" }
+}
